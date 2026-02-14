@@ -53,7 +53,7 @@ const Proposal = () => {
                     initial={{ scale: 0.8, opacity: 0 }}
                     animate={{ scale: 1, opacity: 1 }}
                     src={accepted
-                        ? "https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOHp6bzZpMHB6amV4eXp6bzZpMHB6amV4eXp6bzZpMHB6amV4eCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/K1TQa8wwS8W76/giphy.gif"
+                        ? "https://media.tenor.com/sBArzakfLQsAAAAM/mochi-%E3%82%82%E3%81%A1%E3%81%AD%E3%81%93.gif"
                         : photoProposal
                     }
                     alt="Pregunta romántica"

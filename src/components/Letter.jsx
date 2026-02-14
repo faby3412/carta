@@ -18,7 +18,7 @@ Gracias por cada risa compartida, por cada abrazo que reinicia mi mundo y por se
 Hoy quiero recordarte lo increíble que eres y cuánto te quiero.
 Gracias por elegirme todos los días.
 
-Siempre tuyo/a,
+Siempre tuya,
 Tu persona especial ❤️`;
 
     const [displayedText, setDisplayedText] = useState('');
